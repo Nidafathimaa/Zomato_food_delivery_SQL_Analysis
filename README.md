@@ -20,6 +20,7 @@ The dataset contains user session and restaurant information from a food deliver
 - Online Order Availability
 - Cart Items
 - Session Information
+
 The dataset contains 57 columns in total, capturing detailed information about user sessions, restaurant characteristics, and ordering behavior.
 
 # Key Analysis Performed
